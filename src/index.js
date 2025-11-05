@@ -1,14 +1,23 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Header from './components/Header';
+import Content from './components/Content';
+import List from './components/List';
+import Counter from './components/UseEffects';
+import MyForm from './components/Form';
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <>
+    <Header />
+    <Content/>
+    <List/>
+    <Counter/>
+    <MyForm/>
+  </>
 );
 
 // If you want to start measuring performance in your app, pass a function
