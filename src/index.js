@@ -7,17 +7,27 @@ import Content from './components/Content';
 import List from './components/List';
 import Counter from './components/UseEffects';
 import MyForm from './components/Form';
+import App from './App';
+import Welcome from './Welcome';
+import { BrowserRouter } from 'react-router-dom';
+
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <>
-    <Header />
+      <BrowserRouter>
+      <>
+
+{/*     <Header />
     <Content/>
     <List/>
     <Counter/>
     <MyForm/>
-  </>
+    <App/>
+ */}  
+<Welcome/>
+ </>
+ </BrowserRouter>
 );
 
 // If you want to start measuring performance in your app, pass a function
